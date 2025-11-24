@@ -1,0 +1,23 @@
+<!DOCYPE html>
+<html lang="pt-br">
+<head>
+      <meta charset="UTF-8">
+      <title>página Exemplo</roupas de 15 anos>
+      <style>
+body{
+     front-family:Arial, sans-serif;
+     background-color: <div id="f0f8ff"></div>
+     margin:  0;
+     padding:  0; 
+    }
+header {
+     background-color: #e98fff;
+     margin: 0;
+     padding: 0;
+     }
+header{
+    background-color: rgba(255, 47, 192, 0.467);
+    color: white:#e98fff
+    padding: 20px;
+    text
+}
